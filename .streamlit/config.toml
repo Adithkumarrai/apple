@@ -1,0 +1,5 @@
+[client]
+maxUploadSize = 10485760
+
+[logger]
+level = "info"
